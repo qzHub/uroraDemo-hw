@@ -1,0 +1,44 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:2:1-25:12
+	package
+		INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:4:5-23:19
+service#cn.allpublic.mtpushsdk.UserService
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:5:9-12:19
+	android:process
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:8:13-38
+	android:exported
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:7:13-37
+	android:name
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:6:13-62
+intent-filter#action:name:cn.urora.intent.USER_SERVICE
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:9:13-11:29
+action#cn.urora.intent.USER_SERVICE
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:10:17-71
+	android:name
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:10:25-68
+receiver#cn.allpublic.mtpushsdk.UserReceiver
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:15:9-21:20
+	android:exported
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:17:13-37
+	android:name
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:16:13-63
+intent-filter#action:name:cn.urora.intent.USER_RECEIVER
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:18:13-20:29
+action#cn.urora.intent.USER_RECEIVER
+ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:19:17-72
+	android:name
+		ADDED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:19:25-69
+uses-sdk
+INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml
+INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml

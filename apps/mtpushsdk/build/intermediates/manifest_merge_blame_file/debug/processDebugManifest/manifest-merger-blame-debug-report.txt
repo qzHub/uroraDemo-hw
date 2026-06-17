@@ -1,0 +1,40 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="cn.allpublic.mtpushsdk" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+6
+7    <application>
+7-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:4:5-23:19
+8        <service
+8-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:5:9-12:19
+9            android:name="cn.allpublic.mtpushsdk.UserService"
+9-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:6:13-62
+10            android:exported="false"
+10-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:7:13-37
+11            android:process=":remote" >
+11-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:8:13-38
+12            <intent-filter>
+12-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:9:13-11:29
+13                <action android:name="cn.urora.intent.USER_SERVICE" />
+13-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:10:17-71
+13-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:10:25-68
+14            </intent-filter>
+15        </service>
+16
+17        <receiver
+17-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:15:9-21:20
+18            android:name="cn.allpublic.mtpushsdk.UserReceiver"
+18-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:16:13-63
+19            android:exported="false" >
+19-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:17:13-37
+20            <intent-filter>
+20-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:18:13-20:29
+21                <action android:name="cn.urora.intent.USER_RECEIVER" />
+21-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:19:17-72
+21-->/Users/shunihuang/Desktop/tmp/examplefcm/apps/mtpushsdk/src/main/AndroidManifest.xml:19:25-69
+22            </intent-filter>
+23        </receiver>
+24    </application>
+25
+26</manifest>

@@ -1,0 +1,88 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.google.services)
+}
+
+android {
+    namespace 'com.enterprise.jpushdemo'
+    compileSdk 36
+
+
+    signingConfigs {
+//        debug {
+//            storeFile file("x.keystore")
+//            storePassword "xxxtb123"
+//            keyAlias "my-key-alias"
+//            keyPassword "xxxtb123"
+//        }
+//        release {
+//            storeFile file("x.keystore")
+//            storePassword "xxxtb123"
+//            keyAlias "my-key-alias"
+//            keyPassword "xxxtb123"
+//        }
+        debug {
+            storeFile file("release.keystore")
+            storePassword "123456"
+            keyAlias "android.keystore"
+            keyPassword "123456"
+        }
+
+        release {
+            storeFile file("release.keystore")
+            storePassword "123456"
+            keyAlias "android.keystore"
+            keyPassword "123456"
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.enterprise.jpushdemo"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        manifestPlaceholders = [
+                URORA_APPKEY : "8be24ea3d6243f60709b2ecc", //https://portal.push.urora.cc/portal/#/dev/app/30dbb9be9384faa197ee6148/info
+                URORA_CHANNEL: "developer",
+                URORA_PROCESS: ":remote",
+//                XIAOMI_APPID           : "MI-2882303761520233753",
+//                XIAOMI_APPKEY          : "MI-5832023392753",
+//                MEIZU_APPID            : "MZ-145227",
+//                MEIZU_APPKEY           : "MZ-3bc771b4624d43c2a0e2a25ce605e7c1",
+//                OPPO_APPID             : "OP-30679073",
+//                OPPO_APPKEY            : "OP-de47acb7b1914909bd48d9b92ea6cc8f",
+//                OPPO_APPSECRET         : "OP-a893e6ef8f6146458860cb14958d1a34",
+//                VIVO_APPID             : "105522482",
+//                VIVO_APPKEY            : "711f64a91b14bc5962381995ded1709a",
+//                HONOR_APPID            : "220320187",
+        ]
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+
+    implementation project(':apps:mtpushsdk')
+    implementation libs.firebase.messaging
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}
